@@ -1,1 +1,11 @@
-
+{
+  "notifications": [
+    {
+      "id": "win-0.11.0",
+      "title": "راه‌VPN ۰٫۱۱٫۰ ویندوز آمد 🎉",
+      "message": "نسخهٔ جدید ویندوز منتشر شد. برای دانلود بزنید (یک فایل برای همهٔ کامپیوترها، x64 و ARM64).",
+      "url": "https://github.com/godplayerat-debug/RahVPN/releases/download/windows-v0.11.0/RahVPN-0.11.0-Windows.zip",
+      "date": "2026-12-17"
+    }
+  ]
+}
