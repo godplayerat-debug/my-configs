@@ -1,19 +1,19 @@
 {
   "notifications": [
     {
-      "id": "android-0.11.9",
+      "id": "android-0.12.0",
       "platform": "android",
-      "title": "راه‌VPN ۰٫۱۱٫۹ اندروید آمد 🎉",
-      "message": "نسخهٔ جدید اندروید با انتخاب هوشمندتر روش، «راه خروج»، اتصال پایدارتر و رفع بسته شدن برنامه منتشر شد. برای دانلود بزنید؛ روی نسخهٔ رسمی قبلی نصب می‌شود (نسخهٔ آزمایشی را اول پاک کنید).",
-      "url": "https://github.com/godplayerat-debug/RahVPN/releases/download/android-v0.11.9/RahVPN-0.11.9-universal.apk",
-      "date": "2026-12-19"
+      "title": "راه‌VPN ۰٫۱۲٫۰ اندروید آمد 🎉",
+      "message": "نسخهٔ جدید اندروید با «کانفیگ رایگان»، اسکن WARP و MASQUE، ترمیم خودکار موتور و تشخیص سریع‌تر قطعی منتشر شد. برای دانلود بزنید؛ روی نسخهٔ رسمی قبلی نصب می‌شود (نسخهٔ آزمایشی را اول پاک کنید).",
+      "url": "https://github.com/godplayerat-debug/RahVPN/releases/download/android-v0.12.0/RahVPN-0.12.0-universal.apk",
+      "date": "2026-12-22"
     },
     {
-      "id": "win-0.11.9",
-      "title": "راه‌VPN ۰٫۱۱٫۹ ویندوز آمد 🎉",
-      "message": "نسخهٔ جدید ویندوز با «راه خروج»، انتخاب هوشمندتر روش، اتصال پایدارتر و به‌روزرسانی داخل برنامه منتشر شد. برای دانلود بزنید.",
-      "url": "https://github.com/godplayerat-debug/RahVPN/releases/download/windows-v0.11.9/RahVPN-0.11.9-Windows.zip",
-      "date": "2026-12-19",
+      "id": "win-0.12.0",
+      "title": "راه‌VPN ۰٫۱۲٫۰ ویندوز آمد 🎉",
+      "message": "نسخهٔ جدید ویندوز با «کانفیگ رایگان»، اسکن WARP و MASQUE، ترمیم خودکار موتور و تشخیص سریع‌تر قطعی منتشر شد. برای دانلود بزنید.",
+      "url": "https://github.com/godplayerat-debug/RahVPN/releases/download/windows-v0.12.0/RahVPN-0.12.0-Windows.zip",
+      "date": "2026-12-22",
       "platform": "windows"
     }
   ]
